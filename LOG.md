@@ -1,0 +1,10 @@
+# LOG
+
+## 2026-12-01 (run 1: bootstrap)
+- No engine repo existed; created this one locally (no GitHub remote yet, so it can't be pushed).
+- Network allowed only GitHub at first. Pulled the Simplify Summer-2027 + Underclassmen lists from GitHub raw; added 20 hosts to the env allowlist (approved).
+- roles.csv: 90 rows; 21 verified on employer pages (Tinder $43/hr, Zoox, Enova, ICONIQ $50/hr, Five Rings LINK, SIG Discovery…).
+- Key finding: many roles gate on grad window (e.g. Dec 2027–Jun 2028). Beck's grad term must be confirmed.
+- profs.csv: 19 faculty (Fielding + IoES profiles, papers via OpenAlex). 3 research drafts, 4 pipeline drafts.
+- blackwell.md from the official page (deadline Feb 1, 2027; 2 letters; statement of purpose; CV; transcript).
+- waterpolo/PLAN.md written (gate closed). safety-evals gate closed until Dec 11.
