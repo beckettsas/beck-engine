@@ -1,5 +1,9 @@
 # LOG
 
+## 2026-12-01 (grad term)
+- Beck confirmed graduation June 2028. Updated eligibility on 13 roles; Citadel Discover priority dropped to 3 (grad window Dec 2028+), SIG Discovery marked probably-out.
+- Flagged: JPM Data & AI "summer 2028" goal falls after graduation, so it likely means the full-time program.
+
 ## 2026-12-01 (run 2)
 - GitHub repo beckettsas/beck-engine attached as origin. First push.
 - profs.csv 19 → 40: CS (Kai-Wei Chang, Nanyun Peng, Gu, Mirzasoleiman…), Stats (Hazlett, Plečko, Schoenberg…), Econ, Comm, Poli Sci via OpenAlex affiliation strings.

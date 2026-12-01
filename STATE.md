@@ -1,6 +1,9 @@
 # STATE (updated 2026-12-01, run 2)
 
-**Beck's expected graduation term:** _FILL IN (THIS_WEEK #1)_. This decides eligibility for many roles.
+**Beck's expected graduation term:** June 2028 (confirmed by Beck 2026-12-01).
+- That makes summer 2027 his *rising-senior* summer. Use the junior/rising-senior roles with a grad window that covers mid-2028 (Zoox, Enova, ICONIQ, ID.me = YES).
+- Programs that require graduation in Dec 2028 or later (Citadel Discover; SIG Discovery says "winter 2028 or spring 2029") are probably OUT.
+- Summer 2028 comes AFTER graduation, so the JPMorgan Data & AI "summer 2028" dream likely means the full-time program or a summer 2027 internship, not a 2028 internship. UNVERIFIED until the JPM page can be read. Flag for Beck.
 
 ## Gates
 | Workstream | Gate | Status |
