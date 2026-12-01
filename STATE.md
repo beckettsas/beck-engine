@@ -1,4 +1,4 @@
-# STATE (updated 2026-12-01, run 1)
+# STATE (updated 2026-12-01, run 2)
 
 **Beck's expected graduation term:** _FILL IN (THIS_WEEK #1)_. This decides eligibility for many roles.
 
@@ -11,10 +11,10 @@
 | D. safety-evals/ | opens Dec 11, 2026 | CLOSED |
 
 ## Counts
-- `pipeline/roles.csv`: 90 rows (target 100+). 21 verified on the employer's own page this run. 69 sourced from the Simplify / Underclassmen GitHub lists (fetched), employer page NOT yet verified. Priority 1: 7.
-- Startups: ~2 (target ~20). Wellfound / YC were unreachable this run; workatastartup.com is now allowed.
+- `pipeline/roles.csv`: 92 rows (target 100+). 23 verified on employer pages; 69 from the Simplify / Underclassmen lists (employer page NOT yet verified: all of them are on Workday/iCIMS/Oracle sites that aren't allowlisted). Priority 1: 7.
+- Startups: 6 (Simbe, Pattern, Duetti, Nexus Cognitive, Strada-ish, Zoox is a subsidiary). YC board has only SWE interns right now; Wellfound not allowlisted.
 - `pipeline/drafts/`: 4 (Tinder, Zoox, ICONIQ, SIG)
-- `research/profs.csv`: 19 (target 40+). Biostat 14, IoES/Geog/AOS 5. Stats-dept primary: Dai, McKinnon (+Banerjee joint).
+- `research/profs.csv`: 40 (target met). Biostat 14, IoES/Geog/AOS 5, Stats & DS 8, CS 6, Econ 4, Comm 3, Poli Sci 2. The 21 added in run 2 have dept from paper affiliations; faculty rank, lab URL and email are UNVERIFIED (dept sites unreachable).
 - `research/drafts/`: 3 (McKinnon, Bargagli Stoffi, Guang Cheng)
 - `research/blackwell.md`: done from the official page. The mathprograms.org form isn't opened yet.
 
@@ -25,8 +25,11 @@
 - Meta careers pages render with JS (empty HTML). Citadel Securities returns a bot check (403).
 - WebFetch subagents could NOT reach any of these hosts even after the allowlist change. Use curl from Bash.
 
+- Run 2 added: www.ycombinator.com, www.jpmorganchase.com, api.ashbyhq.com, jobs.ashbyhq.com. JPMorgan careers returns 403 (bot block), so JPM Data & AI is still UNVERIFIED.
+- GitHub: origin = beckettsas/beck-engine (repo is PUBLIC; Beck was told he may want it private).
+
 ## Next run, in order
-1. Re-verify the Simplify rows on reachable hosts (greenhouse/lever) and add 10+ rows to pass 100.
-2. Find ~18 startups via workatastartup.com.
-3. CS ML / AI-safety faculty (cs.ucla.edu blocked by TLS; try OpenAlex by UCLA + topic), econ, comm/polisci, more Stats → 40+.
-4. JPMorgan Data & AI: careers.jpmorgan.com is now allowed. Get the class-year rules and sophomore pipeline.
+1. Push roles past 100: look for more ATS-hosted (greenhouse/lever/ashby) DS/analytics roles in Simplify, incl. Off-Season README.
+2. Startups: retry YC data-science pages weekly; consider asking Beck to allow wellfound.com.
+3. Confirm faculty status/emails for the 21 OpenAlex-sourced profs (try statistics.ucla.edu / cs.ucla.edu again).
+4. Dec 11: open safety-evals gate (Inspect scaffold + READING.md + programs list).

@@ -1,5 +1,11 @@
 # LOG
 
+## 2026-12-01 (run 2)
+- GitHub repo beckettsas/beck-engine attached as origin. First push.
+- profs.csv 19 → 40: CS (Kai-Wei Chang, Nanyun Peng, Gu, Mirzasoleiman…), Stats (Hazlett, Plečko, Schoenberg…), Econ, Comm, Poli Sci via OpenAlex affiliation strings.
+- roles.csv 90 → 92: startups Duetti, Nexus Cognitive (venture-backed per posting). YC board has no data interns now.
+- Allowlisted YC, JPM, Ashby; JPMorgan site still 403. Data & AI facts UNVERIFIED.
+
 ## 2026-12-01 (run 1: bootstrap)
 - No engine repo existed; created this one locally (no GitHub remote yet, so it can't be pushed).
 - Network allowed only GitHub at first. Pulled the Simplify Summer-2027 + Underclassmen lists from GitHub raw; added 20 hosts to the env allowlist (approved).
