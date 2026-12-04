@@ -1,9 +1,11 @@
 # STATE (updated 2026-12-01, run 2)
 
-**Beck's expected graduation term:** June 2028 (confirmed by Beck 2026-12-01).
-- That makes summer 2027 his *rising-senior* summer. Use the junior/rising-senior roles with a grad window that covers mid-2028 (Zoox, Enova, ICONIQ, ID.me = YES).
-- Programs that require graduation in Dec 2028 or later (Citadel Discover; SIG Discovery says "winter 2028 or spring 2029") are probably OUT.
-- Summer 2028 comes AFTER graduation, so the JPMorgan Data & AI "summer 2028" dream likely means the full-time program or a summer 2027 internship, not a 2028 internship. UNVERIFIED until the JPM page can be read. Flag for Beck.
+**Beck's graduation plan (updated 2026-12-04, from Beck):** most likely **June 2029** (adding a French minor; not official yet). **June 2028 is still possible**, and Beck wants to stay in contention for roles that require it.
+- So every grad-sensitive role is marked twice in `sophomore_ok`: "2028 grad: YES/NO | 2029 grad: YES/NO". Never drop a role just because it fits only one of the two.
+- 2028-only roles (Zoox, Enova, ICONIQ, ID.me, Attain): apply as a June-2028 candidate. Only list June 2028 on an application while it's a real option.
+- 2029-only programs (Citadel Discover, SIG Discovery): back to priority 1/2.
+- With a 2029 graduation, a summer 2028 internship works again, so the JPMorgan Data & AI summer-2028 goal is back on (details UNVERIFIED; JPM site blocks fetches).
+- Remind Beck to decide before ~Aug 2027, when summer-2028 recruiting starts and offers start asking for a firm grad date.
 
 ## Gates
 | Workstream | Gate | Status |

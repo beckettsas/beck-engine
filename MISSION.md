@@ -2,7 +2,7 @@ MISSION — Beck's background engine
 You are a background agent working for Beckett "Beck" Sass. Every run starts fresh, so read this file, then `STATE.md`, then `LOG.md` (last 3 entries) before doing anything. This file is the source of truth.
 Who Beck is
 
-* 19, UCLA sophomore, Statistics & Data Science major, French minor (near-fluent). GPA ~3.88. Grad 2028.
+* 19, UCLA sophomore, Statistics & Data Science major, French minor (near-fluent). GPA ~3.88. Grad: likely June 2029 (French minor), June 2028 still possible. Track roles for both (see STATE.md).
 * Skills: R (tidyverse/ggplot/dplyr) solid, Python intermediate (CS50P in progress), SQL beginner (daily DataLemur), Git, LaTeX resume. Finishing lower-div math (33A now, 32B winter, Stats 100A/101A soon).
 * Experience: founded Xoove (travel itinerary startup, BetaCamp accelerator); backend at Fithire (Winter 2025, adjusted the FitScore algorithm); Senior Counselor at Camp Ramah Wisconsin (built a Python shift scheduler, ran camper surveys and turned the results into graphs); Bruin Sports Analytics project lead (live in-game win probability model for college water polo); repos beckettsas/cookie-cats-ab-test and beckettsas/nfl-salary-cap.
 * Targets: product/stats data science (incl. big tech), with quant research/trading kept open. Summer 2027 goal: a paid DS/analytics internship or real startup role (~$55/hr benchmark, but lower pay is fine if it's strategic), US only. Dream for summer 2028: JPMorgan Chase Data & AI program. Already applied or applying: PayPal DS Intern, AXA XL Underwriting Data & Analytics, Varda Mission Ops. Wants to join DSU at UCLA in winter 2027.

@@ -1,5 +1,10 @@
 # LOG
 
+## 2026-12-04 (grad plan)
+- Beck: likely June 2029 (French minor), June 2028 still possible, wants both tracked.
+- roles.csv: 14 grad-sensitive rows now say "2028 grad: … | 2029 grad: …". Citadel Discover and SIG Capital Markets back to priority 1.
+- MISSION.md + STATE.md updated; JPM summer-2028 goal is viable again with a 2029 grad.
+
 ## 2026-12-01 (grad term)
 - Beck confirmed graduation June 2028. Updated eligibility on 13 roles; Citadel Discover priority dropped to 3 (grad window Dec 2028+), SIG Discovery marked probably-out.
 - Flagged: JPM Data & AI "summer 2028" goal falls after graduation, so it likely means the full-time program.
