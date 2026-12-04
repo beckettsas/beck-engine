@@ -28,3 +28,8 @@
 - Added pipeline/drafts/nfl-linkedin.md: 3 InMail notes plus short connection notes (Seahawks, Bengals, Chiefs). Targets come from Beck's own sports tracker (UNVERIFIED by engine).
 - People/Playbook tabs blocked: no Google Sheets editor connector in session. Originals untouched.
 - Declined automated LinkedIn scraping (ToS + account risk); manual search-and-paste workflow offered instead.
+
+## 2026-12-04 (recruiting brief, public-research pass)
+- Ran Beck's "Relationship-Driven Recruiting" brief without the LinkedIn export, résumé or offline notes. Outputs are in `private/` (gitignored: they name real contacts, and this repo is public).
+- 28 opportunities scored (23 VERIFIED/PLAUSIBLE). New: Riot DE intern (closes Jan 4), PrizePicks DS (spring), HRT DS, Intuitive, Mets DS (third-party).
+- Pareto Health posting gone (404). Mariners 2027 DS intern closed Sep 22.

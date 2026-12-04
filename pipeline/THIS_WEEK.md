@@ -19,6 +19,8 @@ Finals are coming (33A final ~Dec 10). These are small on purpose. Do #1 first, 
 5. **Calendar it: UCLA Winter 2027 STEM Fair, Wed Jan 13, 3–7pm, Ackerman Grand Ballroom (2 min).** Add it to your calendar now. You'll prep in early January.
    Source: https://career.ucla.edu/events/2027/01/13/winter-2027-stem-fair/
 
+**New (Dec 4):** the Mets have a summer 2027 Intern, Data Science role in Baseball Analytics (third-party listing; open the Mets careers page to confirm, and apply with a non-.edu email). Riot Games Data Engineering intern closes **Jan 4** (needs a 2028 grad date). Details are in your private recruiting folder (`memo.md`).
+
 Spare 15 min after finals: open `research/blackwell.md` and email two faculty about recommendation letters. The Blackwell application is due Feb 1, and asking at least 3 weeks ahead means asking by about Jan 8.
 
 Not this week: Zoox, SIG Discovery and the research emails. They're drafted and waiting in `pipeline/drafts/` and `research/drafts/`.
