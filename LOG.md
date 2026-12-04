@@ -23,3 +23,8 @@
 - profs.csv: 19 faculty (Fielding + IoES profiles, papers via OpenAlex). 3 research drafts, 4 pipeline drafts.
 - blackwell.md from the official page (deadline Feb 1, 2027; 2 letters; statement of purpose; CV; transcript).
 - waterpolo/PLAN.md written (gate closed). safety-evals gate closed until Dec 11.
+
+## 2026-12-04 (NFL drafts)
+- Added pipeline/drafts/nfl-linkedin.md: 3 InMail notes plus short connection notes (Seahawks, Bengals, Chiefs). Targets come from Beck's own sports tracker (UNVERIFIED by engine).
+- People/Playbook tabs blocked: no Google Sheets editor connector in session. Originals untouched.
+- Declined automated LinkedIn scraping (ToS + account risk); manual search-and-paste workflow offered instead.
