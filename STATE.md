@@ -1,4 +1,4 @@
-# STATE (updated 2026-12-01, run 2)
+# STATE (updated 2026-12-08, run 3)
 
 **Beck's graduation plan (updated 2026-12-04, from Beck):** most likely **June 2029** (adding a French minor; not official yet). **June 2028 is still possible**, and Beck wants to stay in contention for roles that require it.
 - So every grad-sensitive role is marked twice in `sophomore_ok`: "2028 grad: YES/NO | 2029 grad: YES/NO". Never drop a role just because it fits only one of the two.
@@ -16,12 +16,13 @@
 | D. safety-evals/ | opens Dec 11, 2026 | CLOSED |
 
 ## Counts
-- `pipeline/roles.csv`: 92 rows (target 100+). 23 verified on employer pages; 69 from the Simplify / Underclassmen lists (employer page NOT yet verified: all of them are on Workday/iCIMS/Oracle sites that aren't allowlisted). Priority 1: 7.
-- Startups: 6 (Simbe, Pattern, Duetti, Nexus Cognitive, Strada-ish, Zoox is a subsidiary). YC board has only SWE interns right now; Wellfound not allowlisted.
-- `pipeline/drafts/`: 4 (Tinder, Zoox, ICONIQ, SIG)
-- `research/profs.csv`: 40 (target met). Biostat 14, IoES/Geog/AOS 5, Stats & DS 8, CS 6, Econ 4, Comm 3, Poli Sci 2. The 21 added in run 2 have dept from paper affiliations; faculty rank, lab URL and email are UNVERIFIED (dept sites unreachable).
-- `research/drafts/`: 3 (McKinnon, Bargagli Stoffi, Guang Cheng)
-- `research/blackwell.md`: done from the official page. The mathprograms.org form isn't opened yet.
+- `pipeline/roles.csv`: **105 rows** (target met). 34 re-checked live on employer ATS APIs on 2026-12-08. Closed: Pareto Health, Pattern. Veeam re-check blocked (EU Greenhouse host not allowlisted). Priority 1: 9 (added Riot, PrizePicks).
+- New 12-08: Riot DE (closes Jan 4, 2028-only), PrizePicks DS (spring), HRT DS, Intuitive PA&DS, Fanatics PM Seattle, Tactile Medical, iCapital (both grad years), DriveWealth, Horizon3.ai (AI security), Xometry, Octaura, Addepar, TerraPower.
+- Startups: 7 open (Simbe, Duetti, Nexus Cognitive, Horizon3.ai, Strada-ish…) + Strix (warm, unposted; tracked privately).
+- `pipeline/drafts/`: 5 (Tinder, Zoox, ICONIQ, SIG, NFL). More drafts naming real contacts are in `private/` (gitignored).
+- `research/profs.csv`: 40. On 12-08, 13 of the 21 OpenAlex-sourced faculty were re-checked (UCLA is a last-known institution, with 2025-26 papers). 4 OpenAlex identity mismatches flagged: Yuhua Zhu, Eran Halperin, Jiale Han, Andres Santos (priority set to 3 until manually checked).
+- `research/drafts/`: 3. `research/blackwell.md`: done.
+- `private/recruiting/`: Beck's recruiting-brief deliverables + LinkedIn findings (NOT in git; the repo is public). If the container resets, they're lost: Beck has copies.
 
 ## Network notes (important for next run)
 - Added to the Default env allowlist this run: UCLA math/ph/ioes/career, greenhouse/lever/smartrecruiters APIs, SIG, Jane Street, Citadel Securities, Meta careers, PayPal Workday, JPM careers, OpenAlex, arXiv, workatastartup.
@@ -34,6 +35,7 @@
 - GitHub: origin = beckettsas/beck-engine (repo is PUBLIC; Beck was told he may want it private).
 
 ## Next run, in order
+0. **Mon Dec 14 run: open the safety-evals gate** (it opens Dec 11; the Thu Dec 10 run is still before it).
 1. Push roles past 100: look for more ATS-hosted (greenhouse/lever/ashby) DS/analytics roles in Simplify, incl. Off-Season README.
 2. Startups: retry YC data-science pages weekly; consider asking Beck to allow wellfound.com.
 3. Confirm faculty status/emails for the 21 OpenAlex-sourced profs (try statistics.ucla.edu / cs.ucla.edu again).

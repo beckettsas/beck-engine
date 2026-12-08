@@ -33,3 +33,10 @@
 - Ran Beck's "Relationship-Driven Recruiting" brief without the LinkedIn export, résumé or offline notes. Outputs are in `private/` (gitignored: they name real contacts, and this repo is public).
 - 28 opportunities scored (23 VERIFIED/PLAUSIBLE). New: Riot DE intern (closes Jan 4), PrizePicks DS (spring), HRT DS, Intuitive, Mets DS (third-party).
 - Pareto Health posting gone (404). Mariners 2027 DS intern closed Sep 22.
+
+## 2026-12-08 (run 3, scheduled)
+- roles.csv 92 → 105: 13 new roles verified on employer ATS APIs (Riot DE closes Jan 4; iCapital accepts both grad years; Horizon3.ai AI-security research $40-50/hr). 34 rows re-checked live today.
+- Closed: Pareto Health, Pattern. Veeam couldn't be re-checked (EU host blocked).
+- research: statistics/cs.ucla.edu still unreachable. Re-checked 21 OpenAlex profs: 13 confirmed UCLA-affiliated with 2025-26 papers; 4 identity mismatches flagged.
+- New AI-evals-relevant papers: Kai-Wei Chang (LLM moderation audit), Plečko (causally fair LLM generation).
+- Gates: waterpolo/raw still empty; safety-evals opens Dec 11 (next Monday run).
