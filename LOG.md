@@ -40,3 +40,9 @@
 - research: statistics/cs.ucla.edu still unreachable. Re-checked 21 OpenAlex profs: 13 confirmed UCLA-affiliated with 2025-26 papers; 4 identity mismatches flagged.
 - New AI-evals-relevant papers: Kai-Wei Chang (LLM moderation audit), Plečko (causally fair LLM generation).
 - Gates: waterpolo/raw still empty; safety-evals opens Dec 11 (next Monday run).
+
+## 2026-12-10 PT (run 4, scheduled)
+- NFL league 2027 Undergraduate Summer Intern (CA Inglewood + NY) posted Dec 9: $26/hr, deadline Dec 22, "junior (rising senior) graduating Winter 2027 or Spring 2028". Added as priority 1 (CA).
+- Re-checked all ATS rows: DriveWealth closed; the others are unchanged.
+- research: fixed Yuhua Zhu's OpenAlex identity; 3 others remain UNVERIFIED. UCLA undergrad-research site blocked (redirect host not allowlisted).
+- Gates: safety-evals stays closed this run (fired Dec 10 PT); opens Mon Dec 14. waterpolo/raw still empty.
